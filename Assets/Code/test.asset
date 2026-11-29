@@ -12,3 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed6d0258768a3ac40888fd9c884d47a5, type: 3}
   m_Name: test
   m_EditorClassIdentifier: Assembly-CSharp::TextData
+  texts:
+  - a
+  - b
