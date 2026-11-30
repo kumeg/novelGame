@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: test
   m_EditorClassIdentifier: Assembly-CSharp::TextData
   texts:
-  - a
-  - b
+  - "\u3042\u3044\u3046:\u3042\u3046\u3048\u304A\u3044"
+  - asdrf:aaaaaaaaaaaaaaaaaa
